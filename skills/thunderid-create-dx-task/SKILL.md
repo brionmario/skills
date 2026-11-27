@@ -10,7 +10,7 @@ You are creating a Developer Experience GitHub issue in the `thunder-id/thunderi
 
 ## Defaults
 
-- **Default assignee:** `brionmario` — use this unless the user specifies otherwise.
+- **Default assignee:** none. Leave the issue unassigned, and never assign `brionmario` (or `@me`) by default. Assign someone only when the user names them for this issue.
 - **Default parent umbrella issue:** `#1895`
 
 ## References
@@ -512,7 +512,7 @@ Show the user a preview using plain markdown (no tool call yet):
 **Repo:** thunder-id/thunderid
 **Title:** <title>
 **Labels:** <labels>
-**Assignee:** <assignee>
+**Assignee:** <assignee, or "none">
 **Milestone:** <milestone or none>
 
 ---
@@ -548,7 +548,7 @@ gh issue create \
   --milestone "<milestone title>"
 ```
 
-Use exactly the labels listed under the matching type's "Labels" section above — do not add `Developer Experience` for Type 5 (Improvement), which uses `Type/Improvement` alone. Omit `--assignee` if none was provided. Omit `--milestone` if none was provided. Omit the second `--label` flag if the type specifies only one label.
+Use exactly the labels listed under the matching type's "Labels" section above — do not add `Developer Experience` for Type 5 (Improvement), which uses `Type/Improvement` alone. Omit `--assignee` unless the user named an assignee for this issue. Omit `--milestone` if none was provided. Omit the second `--label` flag if the type specifies only one label.
 
 After creation, output the issue URL so the user can open it directly.
 
