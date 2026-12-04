@@ -12,7 +12,7 @@
     {
       "name": "brionmario-skills",
       "source": "./",
-      "description": "Brion Mario's everyday agent skills: web development, presentations and more.",
+      "description": "Brion Mario's everyday agent skills: web development, presentations, ThunderID maintenance and more.",
       "category": "productivity",
       "keywords": ["skills", "engineering", "web-dev", "productivity"]
     }

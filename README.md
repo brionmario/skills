@@ -8,7 +8,7 @@ The agent skills I use every day. They are small, plain [Agent Skills](https://g
 
 Looking for something else?
 
-- **ThunderID skills** (DX issues, PRs in ThunderID repos): [brionmario/thunderid-skills](https://github.com/brionmario/thunderid-skills)
+- **ThunderID skills for developers** (install, framework integrations): [thunder-id/skills](https://github.com/thunder-id/skills)
 - **Agents** (PR reviewer with my review rules): [brionmario/agents](https://github.com/brionmario/agents)
 
 ## Installation
@@ -76,8 +76,17 @@ git clone https://github.com/brionmario/skills.git && ./skills/scripts/link-skil
 
 - **[create-presentation](./skills/productivity/create-presentation/SKILL.md)**: Turn a script, outline or topic into a self-contained HTML slide deck in my portfolio's design language. [Docs](./docs/productivity/create-presentation.md)
 
+### ThunderID
+
+[All ThunderID skills](./skills/thunderid/README.md)
+
+**Model-invoked**
+
+- **[thunderid-create-dx-task](./skills/thunderid/thunderid-create-dx-task/SKILL.md)**: File a Developer Experience issue in `thunder-id/thunderid` (umbrella, ecosystem SDK, SDK, integration, improvement or bug) from the repo's own templates. [Docs](./docs/thunderid/thunderid-create-dx-task.md)
+- **[thunderid-create-pr](./skills/thunderid/thunderid-create-pr/SKILL.md)**: Open a pull request in a ThunderID repo using that repo's commit style and PR template, as a single commit. [Docs](./docs/thunderid/thunderid-create-pr.md)
+
 ## Adding a skill
 
 1. Create `skills/<bucket>/<skill-name>/SKILL.md` (frontmatter needs `name` and `description`). Start in `in-progress/` if it isn't ready.
 2. Test it locally with `claude --plugin-dir .`, then `/reload-plugins` after changes.
-3. When it's ready, move it to `engineering/` or `productivity/` and follow the checklist in [AGENTS.md](./AGENTS.md): plugin manifest, both READMEs and a docs page.
+3. When it's ready, move it to `engineering/`, `productivity/` or `thunderid/` and follow the checklist in [AGENTS.md](./AGENTS.md): plugin manifest, both READMEs and a docs page.

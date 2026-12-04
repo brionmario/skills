@@ -4,10 +4,11 @@ Skills live in bucket folders under `skills/`:
 
 - `engineering/`: code work
 - `productivity/`: non-code work
+- `thunderid/`: maintaining ThunderID (issues, PRs in ThunderID repos)
 - `in-progress/`: public on purpose, still being shaped, not shipped in the plugin
 - `deprecated/`: no longer used
 
-`engineering/` and `productivity/` are the **promoted** buckets. Every skill in them must have:
+`engineering/`, `productivity/` and `thunderid/` are the **promoted** buckets. Every skill in them must have:
 
 1. an entry in `.claude-plugin/plugin.json`'s `skills` array (the plugin ships exactly the promoted set),
 2. a line in the top-level `README.md`, with the skill name linked to its `SKILL.md`,
@@ -20,7 +21,7 @@ The top-level and promoted bucket `README.md`s group skills into **User-invoked*
 
 A docs page has four sections, in this order: **What it does**, **When to reach for it**, **Common questions**, **It's working if**. When you add, rename or change what a promoted skill does, update its docs page too.
 
-ThunderID skills do not belong here; they live in `brionmario/thunderid-skills`. Agents live in `brionmario/agents`.
+Skills in `thunderid/` keep a `thunderid-` name prefix so they stay distinct from general skills. Agents live in `brionmario/agents`, not here.
 
 ## Releasing
 
