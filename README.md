@@ -82,6 +82,7 @@ git clone https://github.com/brionmario/skills.git && ./skills/scripts/link-skil
 
 **Model-invoked**
 
+- **[create-banner](./skills/productivity/create-banner/SKILL.md)**: Render a README or repo banner in my portfolio style, in dark and light variants, with my portrait over a bold geometric band. [Docs](./docs/productivity/create-banner.md)
 - **[create-presentation](./skills/productivity/create-presentation/SKILL.md)**: Turn a script, outline or topic into a self-contained HTML slide deck in my portfolio's design language. [Docs](./docs/productivity/create-presentation.md)
 
 ### ThunderID
