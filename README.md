@@ -4,57 +4,80 @@
 [![Codex CLI](https://img.shields.io/badge/Codex%20CLI-000000?logo=openai&logoColor=white)](https://developers.openai.com/codex)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-open%20standard-6E56CF)](https://github.com/anthropics/skills)
 
-My personal collection of [Agent Skills](https://github.com/anthropics/skills) — an open, portable format for packaging procedural knowledge that any compatible coding agent can load. This repo is also a [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces), so the same skills install as a single plugin there, or drop straight into any other Agent-Skills-compatible tool (Codex CLI, Cursor, GitHub Copilot, Gemini CLI, and others).
+The agent skills I use every day. They are small, plain [Agent Skills](https://github.com/anthropics/skills), so they work in Claude Code, Codex, Copilot, Cursor and any other tool that reads `SKILL.md`. Take them, change them, make them yours.
 
-## Skills
+Looking for something else?
 
-- **create-presentation** — Generate single-file HTML slide presentations with Brion Mario's portfolio design language.
-- **thunderid-create-dx-task** — Create a Developer Experience GitHub issue in the `thunder-id/thunderid` repo.
-- **thunderid-create-pr** — Open a pull request in a ThunderID repo, following that repo's own commit style and PR template.
-- **web-dev** — General web development work in any frontend or full-stack codebase, with an accessibility, performance, and responsive review pass.
+- **ThunderID skills** (DX issues, PRs in ThunderID repos): [brionmario/thunderid-skills](https://github.com/brionmario/thunderid-skills)
+- **Agents** (PR reviewer with my review rules): [brionmario/agents](https://github.com/brionmario/agents)
 
-## Install
+## Installation
 
-### Claude Code
+A plugin updates itself. The manual options copy or link files that you update yourself. Pick one per tool, or you'll get every skill twice.
 
-Add the marketplace once, then install the plugin:
+<details>
+<summary><strong>Claude Code</strong></summary>
 
 ```
 /plugin marketplace add brionmario/skills
-/plugin install brion-skills@brion-skills
+/plugin install brionmario-skills@brionmario
 ```
 
-For local development, point Claude Code straight at your checkout instead:
+For local development, point Claude Code at your checkout instead:
 
-```
+```bash
 claude --plugin-dir /path/to/skills
 ```
 
-### Codex CLI
+</details>
 
-This repo is also a Codex plugin (`.codex-plugin/plugin.json`) with its own marketplace manifest (`.agents/plugins/marketplace.json`). Add the marketplace and install the plugin:
+<details>
+<summary><strong>Codex</strong></summary>
 
-```
+```bash
 codex plugins marketplace add https://github.com/brionmario/skills.git
-codex plugins install brion-skills
+codex plugins install brionmario-skills
 ```
 
-For quick, repo-scoped skills without going through a plugin/marketplace, you can instead symlink individual skill folders straight into `.agents/skills/`:
+Restart Codex if a newly installed skill doesn't show up.
 
+</details>
+
+<details>
+<summary><strong>Any other agent, or editable files</strong></summary>
+
+```bash
+npx skills@latest add brionmario/skills
 ```
-git clone https://github.com/brionmario/skills.git ~/dev/brion-skills
-mkdir -p .agents/skills
-ln -s ~/dev/brion-skills/skills/*/ .agents/skills/
+
+Or clone the repo and link every skill into `~/.claude/skills` and `~/.agents/skills`:
+
+```bash
+git clone https://github.com/brionmario/skills.git && ./skills/scripts/link-skills.sh
 ```
 
-Restart Codex if a newly installed or linked skill doesn't show up.
+</details>
 
-### Other Agent Skills-compatible tools
+## Skills
 
-Any tool that supports the [Agent Skills](https://github.com/anthropics/skills) open standard (Cursor, GitHub Copilot, Gemini CLI, VS Code, and 30+ others) reads the same `SKILL.md` format. Copy or symlink the relevant `skills/<skill-name>/` folder into wherever your tool looks for skills.
+### Engineering
 
-## Adding a new skill
+[All engineering skills](./skills/engineering/README.md)
 
-1. Create a folder under `skills/<skill-name>/` with a `SKILL.md` (frontmatter needs `name` and `description`).
-2. Run `claude --plugin-dir .` to test it locally in Claude Code, then `/reload-plugins` after changes.
-3. Bump the `version` in both `.claude-plugin/plugin.json` and `.codex-plugin/plugin.json` before pushing a release.
+**Model-invoked**
+
+- **[web-dev](./skills/engineering/web-dev/SKILL.md)**: Everyday frontend and full-stack web work in any framework, ending with an accessibility, performance and responsive check in a real browser. [Docs](./docs/engineering/web-dev.md)
+
+### Productivity
+
+[All productivity skills](./skills/productivity/README.md)
+
+**Model-invoked**
+
+- **[create-presentation](./skills/productivity/create-presentation/SKILL.md)**: Turn a script, outline or topic into a self-contained HTML slide deck in my portfolio's design language. [Docs](./docs/productivity/create-presentation.md)
+
+## Adding a skill
+
+1. Create `skills/<bucket>/<skill-name>/SKILL.md` (frontmatter needs `name` and `description`). Start in `in-progress/` if it isn't ready.
+2. Test it locally with `claude --plugin-dir .`, then `/reload-plugins` after changes.
+3. When it's ready, move it to `engineering/` or `productivity/` and follow the checklist in [AGENTS.md](./AGENTS.md): plugin manifest, both READMEs and a docs page.

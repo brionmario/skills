@@ -1,10 +1,10 @@
 {
-  "name": "brion-skills",
-  "version": "1.0.0",
-  "description": "Brion Mario's personal collection of Claude Code skills for ThunderID maintenance and general workflows.",
+  "name": "brionmario-skills",
+  "version": "2.0.0",
+  "description": "Brion Mario's everyday agent skills: web development, presentations and more.",
   "author": {
     "name": "Brion Mario",
-    "email": "brion@wso2.com"
+    "url": "https://github.com/brionmario"
   },
   "repository": "https://github.com/brionmario/skills",
   "license": "Apache-2.0",
