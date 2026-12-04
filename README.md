@@ -1,3 +1,11 @@
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./docs/assets/banner-light.png">
+    <img alt="Agent Skills by Brion Mario" src="./docs/assets/banner-dark.png" width="400">
+  </picture>
+</p>
+
 # Skills
 
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?logo=claude&logoColor=white)](https://code.claude.com)
