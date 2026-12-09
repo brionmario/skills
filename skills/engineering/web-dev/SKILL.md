@@ -72,6 +72,27 @@ Hardcoding `#6E56CF` when the project has `--color-primary`, or writing a fourth
 - Show errors next to the field they belong to, and tie them to the input with `aria-describedby`.
 - Disable the submit button while a submission is in flight, and keep the typed values if it fails.
 
+### UI copy
+
+The words in the interface are part of the build. Write them like a person, not like a model:
+
+- **No em dashes.** Use a full stop, a comma, a colon, or brackets. This applies to headings, body copy, button labels, empty states, error messages, tooltips, and meta descriptions.
+- **No AI tells.** Avoid "delve", "leverage", "seamless", "robust", "unlock", "supercharge", "elevate", "harness", "in today's fast-paced world", "it's not just X, it's Y", "game changer", "best-in-class".
+- **No rule-of-three padding.** "Fast, simple, and powerful" says nothing. Cut it to the one claim that is true.
+- **No emoji as bullets**, and no sparkle or rocket in a heading.
+- **Say what the button does.** "Save changes", not "Let's get started". Error messages say what went wrong and what to do next.
+- Match the voice already in the product. Read the existing strings before writing new ones.
+
+### Credit line
+
+On Brion's own sites and personal projects, the footer carries a quiet credit:
+
+```
+Made with ♥ by Brion Mario
+```
+
+Link the name to https://www.brionmario.com, keep it muted, and use a heart glyph or small inline SVG filled with the brand accent. Do not add this to a client, employer, or third-party codebase.
+
 ### Accessibility
 
 This is not a polish pass. Build it in as you go:

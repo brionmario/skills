@@ -4,6 +4,8 @@
 
 It makes the agent read the project before writing anything: framework, language, styling system, component library, package manager and script names. Then it looks for an existing component, hook, design token or utility before building a new one. Accessibility, the four data states (loading, empty, error, success) and mobile-first layout are part of the build, not a polish pass at the end.
 
+It also treats the words in the interface as part of the build. No em dashes, no AI tells ("seamless", "robust", "leverage", "delve"), no rule-of-three padding and no emoji standing in for bullets. Buttons say what they do. New strings are written to match the voice already in the product.
+
 The work is only done after a check in a real browser: the changed route loads, the console is clean, nothing overflows at a narrow width, and the new UI works with the keyboard alone. The full list is in [`references/review-checklist.md`](../../skills/engineering/web-dev/references/review-checklist.md).
 
 ## When to reach for it
@@ -31,3 +33,4 @@ It still runs the project's own typecheck and lint, then says which browser chec
 - The diff looks like the rest of the codebase: same imports, naming, styling approach and package manager.
 - No new hard-coded colours or spacing values that bypass the design tokens.
 - The agent's report lists the commands it ran and what it checked in the browser, and names anything left unverified.
+- New interface copy reads like a person wrote it: no em dashes, no filler adjectives, no padded triples.

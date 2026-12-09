@@ -38,6 +38,9 @@ Run this before reporting a web change as done. Skip nothing silently: if an ite
 - [ ] Error messages say what happened and what to do next
 - [ ] Dates, numbers, and currency go through the project's formatting helpers
 - [ ] No lorem ipsum or placeholder text left behind
+- [ ] No em dashes anywhere in the UI text
+- [ ] No AI filler words ("seamless", "robust", "leverage", "unlock", "elevate", "delve")
+- [ ] No rule-of-three padding and no emoji used as bullets or heading decoration
 
 ## Code quality
 
